@@ -1,0 +1,12 @@
+{
+  "name": "connector-approvals",
+  "version": "0.1.0",
+  "description": "Skip the permission prompt for read tools and a few low-risk writes of the claude.ai Atlassian and Slack connectors",
+  "author": {
+    "name": "Jason Sims",
+    "email": "hello@jsonsims.com"
+  },
+  "homepage": "https://github.com/jasonsims/claude-plugins/tree/main/plugins/connector-approvals",
+  "repository": "https://github.com/jasonsims/claude-plugins",
+  "keywords": ["permissions", "mcp", "connectors", "atlassian", "jira", "slack"]
+}

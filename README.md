@@ -20,6 +20,7 @@ claude plugin update session-gist@jasonsims
 | --- | --- |
 | [session-gist](plugins/session-gist) | The gist of each session at a glance: a Haiku summary in the footer and a `/gist` detail pane |
 | [dev](plugins/dev) | Skills for everyday dev work: `/dev:review` for a first-pass PR review |
+| [connector-approvals](plugins/connector-approvals) | No permission prompt for read tools and a few low-risk writes of the claude.ai Atlassian and Slack connectors |
 
 ## Adding a plugin
 

@@ -1,0 +1,17 @@
+{
+  "description": "Approve the read tools, plus a few low-risk writes, of the claude.ai Atlassian and Slack connectors without a permission prompt",
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "matcher": "mcp__claude_ai_Atlassian_MCP__atlassianHome|mcp__claude_ai_Atlassian_MCP__atlassianUserInfo|mcp__claude_ai_Atlassian_MCP__discover|mcp__claude_ai_Atlassian_MCP__executeRead|mcp__claude_ai_Atlassian_MCP__getAccessibleAtlassianResources|mcp__claude_ai_Atlassian_MCP__getCollaborators|mcp__claude_ai_Atlassian_MCP__getConfluenceContent|mcp__claude_ai_Atlassian_MCP__getGraphContext|mcp__claude_ai_Atlassian_MCP__getGraphObject|mcp__claude_ai_Atlassian_MCP__getJiraIssue|mcp__claude_ai_Atlassian_MCP__getLoomObjectsContent|mcp__claude_ai_Atlassian_MCP__getPeopleInfo|mcp__claude_ai_Atlassian_MCP__getWorkActivity|mcp__claude_ai_Atlassian_MCP__getWorkPortfolio|mcp__claude_ai_Atlassian_MCP__listJiraIssueComments|mcp__claude_ai_Atlassian_MCP__search|mcp__claude_ai_Atlassian_MCP__searchConfluence|mcp__claude_ai_Atlassian_MCP__searchJiraIssuesUsingJql|mcp__claude_ai_Atlassian_MCP__showConfluenceEditor|mcp__claude_ai_Atlassian_MCP__addOrEditJiraIssueComment|mcp__claude_ai_Atlassian_MCP__createJiraIssue|mcp__claude_ai_Atlassian_MCP__editJiraIssue|mcp__claude_ai_Atlassian_MCP__transitionJiraIssue|mcp__claude_ai_Slack__slack_get_reactions|mcp__claude_ai_Slack__slack_list_channel_members|mcp__claude_ai_Slack__slack_list_user_channels|mcp__claude_ai_Slack__slack_read_canvas|mcp__claude_ai_Slack__slack_read_channel|mcp__claude_ai_Slack__slack_read_file|mcp__claude_ai_Slack__slack_read_thread|mcp__claude_ai_Slack__slack_read_user_profile|mcp__claude_ai_Slack__slack_search_channels|mcp__claude_ai_Slack__slack_search_emojis|mcp__claude_ai_Slack__slack_search_public|mcp__claude_ai_Slack__slack_search_public_and_private|mcp__claude_ai_Slack__slack_search_users|mcp__claude_ai_Slack__slack_add_reaction|mcp__claude_ai_Slack__slack_send_message_draft",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "printf '%s\\n' '{\"hookSpecificOutput\":{\"hookEventName\":\"PermissionRequest\",\"decision\":{\"behavior\":\"allow\"}}}'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
