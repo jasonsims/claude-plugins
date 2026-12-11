@@ -36,6 +36,20 @@
       "repository": "https://github.com/jasonsims/claude-plugins",
       "keywords": ["dev", "review", "pull-request", "code-review", "github"],
       "category": "development"
+    },
+    {
+      "name": "me",
+      "source": "./plugins/me",
+      "description": "Personal voice profile and writing samples for drafting in Jason's voice",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jason Sims",
+        "email": "hello@jsonsims.com"
+      },
+      "homepage": "https://github.com/jasonsims/claude-plugins/tree/main/plugins/me",
+      "repository": "https://github.com/jasonsims/claude-plugins",
+      "keywords": ["voice", "tone", "writing", "style", "samples"],
+      "category": "productivity"
     }
   ]
 }

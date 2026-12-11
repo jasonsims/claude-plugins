@@ -1,0 +1,12 @@
+{
+  "name": "me",
+  "version": "0.1.0",
+  "description": "Personal voice profile and writing samples for drafting in Jason's voice",
+  "author": {
+    "name": "Jason Sims",
+    "email": "hello@jsonsims.com"
+  },
+  "homepage": "https://github.com/jasonsims/claude-plugins/tree/main/plugins/me",
+  "repository": "https://github.com/jasonsims/claude-plugins",
+  "keywords": ["voice", "tone", "writing", "style", "samples"]
+}
