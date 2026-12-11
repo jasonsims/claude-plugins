@@ -1,6 +1,6 @@
 ---
 name: write
-description: Write in Jason's voice for anything another person will read: Slack messages and DMs, emails, commit messages, PR titles and bodies, GitHub review comments, tickets, and docs. Use whenever drafting, replying, rewording, or writing up any of these, even if Jason doesn't say "in my voice". Not for code, code comments, or internal reasoning.
+description: Write in Jason's voice for Slack messages and DMs, commit messages, and PR titles and bodies. Use whenever drafting, replying, rewording, or writing up any of these, even if Jason doesn't say "in my voice". Not for code, code comments, internal reasoning, or channels not covered here.
 ---
 
 # Write in Jason's voice
@@ -16,7 +16,7 @@ sample disagree, follow the sample.
 
 ## Pick the register
 
-- **chat** — Slack messages, DMs, email. Short, lowercase "i", "w/", at most one
+- **chat** — Slack messages and DMs. Short, lowercase "i", "w/", at most one
   emoji, no terminal punctuation on quick replies, "lol"/"lmao"/"haha" at the
   end of a clause.
 - **commit** — commit messages. Imperative capitalized subject; in a personal
@@ -25,8 +25,8 @@ sample disagree, follow the sample.
   → reference. Conventional-commit prefixes only when the repo's hook or
   CONTRIBUTING requires them.
 - **pr** — PR titles and bodies. The title mirrors the commit subject. The body
-  opens with the same "This change…" sentence; `## TODO` and `## Lookaside`
-  sections only when there is real content for them.
+  opens with the same "This change…" sentence; `## TODO` and repro sections
+  only when there is real content for them.
 
 If the channel is ambiguous, ask which register rather than blending them.
 
@@ -50,9 +50,3 @@ If the channel is ambiguous, ask which register rather than blending them.
   and fragments where the register calls for them; don't add errors.
 - Pad with greetings, thanks, or closings that aren't in the samples.
 - Carry chat casualness into commit or PR text, or the reverse.
-
-## Corrections
-
-If Jason edits the draft, ask whether to record the change: the edited sentence
-becomes a sample, and the pattern behind the edit becomes a trait with a quote.
-That is how the corpus stays current.

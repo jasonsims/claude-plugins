@@ -36,7 +36,7 @@ Sources:
 
 3. **Contractions everywhere; "w/" is the most distinctive abbreviation.**
    Also "ya", "y'all", "vm", "tf".
-   - "no we don't share guide content w/ the agent"
+   - "no we don't share [content] w/ the agent"
    - "do you have access to the cost per session?"
    - "Do y'all use PROJ tickets in jira or something different?"
    - "but ya no way to abandon a session"
@@ -169,7 +169,7 @@ Sources:
 - "Hey [name], could we move our 1:1 to next week?"
 - "would you like a workstation?"
 - "would you prefer to start from scratch on a bigger vm or stop working on your current one so i can clone your disk over"
-- "bump PROJ-167731"
+- "bump PROJ-#####"
 
 ### Playful / social DMs
 - "lmao was just gonna message you about that"
@@ -206,11 +206,11 @@ hook-enforced style, not his.
 
 1. **Imperative verb first, capitalized.** Work: `PROJ-##### <Verb> <thing>`.
    Personal: `<Verb> <thing>`.
-   - "PROJ-52996 Add email template for dashboard sharing"
-   - "PROJ-74016 Fix undefined column headers on reports for polls"
-   - "PROJ-63086 Migrate Retention aggs to typescript"
-   - "PROJ-69420 Update group-by-selector to sort value dropdown"
-   - "PROJ-65888 Move the app selector into the target blade"
+   - "PROJ-##### Add email template for [feature]"
+   - "PROJ-##### Fix undefined column headers on [report type]"
+   - "PROJ-##### Migrate [page] aggs to typescript"
+   - "PROJ-##### Update [component] to sort value dropdown"
+   - "PROJ-##### Move the app selector into the [pane]"
    - "Add API key input"
    - "Add funny font"
    - "Remove unused `react_components` directory"
@@ -218,18 +218,18 @@ hook-enforced style, not his.
 
 2. **Work commit bodies open with "This change…"** — 61 of 72 bodies in the
    sample. It states what changed in one sentence, then the reason.
-   - "This change adds a new email template that will be sent out when a dashboard is shared with a specific user."
-   - "This change fixes an issue causing the Create Product Area modal to submit the form whenever a color swatch is clicked."
-   - "This change updates the aggs for the retention page to typescript, along with all of their test fixtures."
+   - "This change adds a new email template that will be sent out when a [dashboard] is shared with a specific user."
+   - "This change fixes an issue causing the [create modal] to submit the form whenever a color swatch is clicked."
+   - "This change updates the aggs for the [page] to typescript, along with all of their test fixtures."
    - "This change removes the loading state workaround we added to address loss of focus on the dropdown search input."
 
 3. **Cause → fix → reference.** Names what broke it and links the PR/issue.
-   - "It was caused by #32490 when we stopped reading columns from the report definition."
-   - "We originally fixed the first part of this in #18913 but then lost that fix as a part of the refactor to debounce the chart aggs in #23302"
+   - "It was caused by ###### when we stopped reading columns from the report definition."
+   - "We originally fixed the first part of this in ###### but then lost that fix as a part of the refactor to debounce the chart aggs in ######"
    - "Related to" / "Relates to" / "See" followed by a link or bullet list.
 
 4. **First-person asides are fine.**
-   - "I also confirmed that `multiselect` can sort grouped options which is the case when selecting an event property."
+   - "I also confirmed that `multiselect` can sort grouped options which is the case when selecting an [event property]."
    - "so I just put the code back to the way it was before the migration but without the implicit return and ternary."
 
 5. **Bodies wrap ~72 chars; no em dashes.** Commas and parentheses instead.
@@ -242,17 +242,17 @@ hook-enforced style, not his.
 7. **Dependency bumps are terse.** "Bump [shared services] to 4.8.30",
    "Bumping [shared services] to match [app]".
 
-8. **Casing inconsistency tolerated.** "PROJ-92860 add no-console ignore in
-   guide.utils" (lowercase after ticket), "update font-style to reasonable
+8. **Casing inconsistency tolerated.** "PROJ-##### add no-console ignore in
+   [module]" (lowercase after ticket), "update font-style to reasonable
    value" (personal repo, lowercase).
 
 ## PR descriptions
 
 1. **First sentence is the "This change…" summary**, same as the commit body.
-   - "This change hooks into the guide save action for both [editor] and [studio] to send a track event with the guide width settings every time a guide is saved."
+   - "This change hooks into the [element] save action for both [editor] and [studio] to send a track event with the [width setting] every time an [element] is saved."
    - "This change fixes an issue causing the script to crash if only a single jira ticket is provided to the `--jira` arg."
 
-2. **Extra sections only when useful**: `## Lookaside` (repro link + code
+2. **Extra sections only when useful**: `## [repro]` (link + code
    block), `## TODO` with `- [x]` checkboxes.
 
 3. **Empty body is acceptable** for promotion/bump PRs.

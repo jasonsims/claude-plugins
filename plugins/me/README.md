@@ -12,7 +12,7 @@ claude plugin install me@jasonsims
 
 | Skill | What it does |
 | --- | --- |
-| `write` | Drafts in Jason's voice for Slack, email, commits and PRs, reading the corpus first |
+| `write` | Drafts in Jason's voice for Slack messages, commits and PRs, reading the corpus first |
 
 `samples/voice-samples.md` is the corpus: traits with verbatim quotes, split by
 register (Slack, commit, PR), drawn from pre-AI commit history and recent Slack
