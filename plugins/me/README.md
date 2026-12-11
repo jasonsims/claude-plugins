@@ -10,10 +10,14 @@ claude plugin install me@jasonsims
 
 ## What's here
 
-- `samples/voice-samples.md` — the corpus: traits with verbatim quotes, split
-  by register (Slack, commit, PR), drawn from pre-AI commit history and recent
-  Slack messages. Company and product names, colleague names, channels, URLs,
-  and ticket keys are replaced with placeholders.
+| Skill | What it does |
+| --- | --- |
+| `write` | Drafts in Jason's voice for Slack, email, commits and PRs, reading the corpus first |
+
+`samples/voice-samples.md` is the corpus: traits with verbatim quotes, split by
+register (Slack, commit, PR), drawn from pre-AI commit history and recent Slack
+messages. Company and product names, colleague names, channels, URLs, and
+ticket keys are replaced with placeholders.
 
 The samples ship with the plugin on purpose: installing it on another machine
-brings the corpus along. Skills that draft from it are the next step.
+brings the corpus along.
